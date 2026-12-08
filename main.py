@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Toast the dry noodle block in hot oil until golden, then boil it in half the water so the starchy broth thickens and clings, turning one cheap packet into smoky tantanmen."
+TEXT = "Toast the dry noodle block in sizzling oil until golden, then boil it in half the water so the starchy broth thickens and clings, turning one cheap packet into smoky tantanmen."
 
 
 def main():
